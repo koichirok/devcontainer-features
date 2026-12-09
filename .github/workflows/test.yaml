@@ -17,6 +17,7 @@ jobs:
         features:
           - github-cli
           - gitlab-cli
+          - goss
         baseImage:
           - debian:latest
           - ubuntu:latest
@@ -37,6 +38,7 @@ jobs:
         features:
           - github-cli
           - gitlab-cli
+          - goss
     steps:
       - uses: actions/checkout@v4
 
