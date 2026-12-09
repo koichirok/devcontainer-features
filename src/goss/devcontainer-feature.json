@@ -1,0 +1,24 @@
+{
+    "name": "Goss",
+    "id": "goss",
+    "version": "0.0.1",
+    "documentationURL": "https://github.com/koichirok/devcontainer-features/tree/main/src/goss",
+    "description": "Install Goss, a YAML-based tool for validating servers and containers",
+    "options": {
+        "version": {
+            "type": "string",
+            "default": "latest",
+            "description": "Goss release version to install, such as '0.4.9' or 'v0.4.9', or 'latest' to install the latest release"
+        },
+        "installDgoss": {
+            "type": "boolean",
+            "default": true,
+            "description": "Install dgoss, the Docker/Podman wrapper; its container runtime must be provided externally"
+        },
+        "installDcgoss": {
+            "type": "boolean",
+            "default": false,
+            "description": "Install dcgoss, the Docker Compose wrapper; its container runtime must be provided externally"
+        }
+    }
+}

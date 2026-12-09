@@ -1,0 +1,76 @@
+{
+    "root_user": {
+        "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+        "features": {
+            "goss": {}
+        },
+        "remoteUser": "root"
+    },
+    "wrappers_disabled": {
+        "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+        "features": {
+            "goss": {
+                "installDgoss": false,
+                "installDcgoss": false
+            }
+        }
+    },
+    "dcgoss_only": {
+        "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+        "features": {
+            "goss": {
+                "installDgoss": false,
+                "installDcgoss": true
+            }
+        }
+    },
+    "pinned_version_legacy": {
+        "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+        "features": {
+            "goss": {
+                "version": "v0.4.9"
+            }
+        }
+    },
+    "pinned_source_wrappers": {
+        "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+        "features": {
+            "goss": {
+                "version": "v0.4.4",
+                "installDcgoss": true
+            }
+        }
+    },
+    "pinned_version_modern": {
+        "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+        "features": {
+            "goss": {
+                "version": "v0.4.10"
+            }
+        }
+    },
+    "debian": {
+        "image": "mcr.microsoft.com/devcontainers/base:debian",
+        "features": {
+            "goss": {}
+        }
+    },
+    "alpine": {
+        "image": "mcr.microsoft.com/devcontainers/base:alpine",
+        "features": {
+            "goss": {}
+        }
+    },
+    "fedora": {
+        "image": "fedora:latest",
+        "features": {
+            "goss": {}
+        }
+    },
+    "rocky_linux": {
+        "image": "rockylinux:9",
+        "features": {
+            "goss": {}
+        }
+    }
+}
