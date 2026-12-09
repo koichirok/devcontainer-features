@@ -1,0 +1,24 @@
+{
+    "name": "Redmine CLI (with persistence)",
+    "id": "redmine-cli",
+    "version": "0.0.1",
+    "documentationURL": "https://github.com/koichirok/devcontainer-features/tree/main/src/redmine-cli",
+    "description": "Install Redmine CLI and persist its configuration in a mounted volume",
+    "options": {
+        "version": {
+            "type": "string",
+            "default": "latest",
+            "description": "Redmine CLI release version to install, such as '2.20.3' or 'v2.20.3', or 'latest'"
+        }
+    },
+    "mounts": [
+        {
+            "source": "${devcontainerId}-redmine-cli",
+            "target": "/dc/redmine-cli",
+            "type": "volume"
+        }
+    ],
+    "onCreateCommand": {
+        "redmine-cli": "/usr/local/share/devcontainer-features/redmine-cli/scripts/oncreate.sh"
+    }
+}
