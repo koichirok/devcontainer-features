@@ -1,0 +1,27 @@
+{
+    "root_user": {
+        "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+        "features": { "redmine-cli": {} },
+        "remoteUser": "root"
+    },
+    "pinned_version": {
+        "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+        "features": { "redmine-cli": { "version": "2.20.3" } }
+    },
+    "debian": {
+        "image": "mcr.microsoft.com/devcontainers/base:debian",
+        "features": { "redmine-cli": {} }
+    },
+    "alpine": {
+        "image": "mcr.microsoft.com/devcontainers/base:alpine",
+        "features": { "redmine-cli": {} }
+    },
+    "fedora": {
+        "image": "fedora:latest",
+        "features": { "redmine-cli": {} }
+    },
+    "rocky_linux": {
+        "image": "rockylinux:9",
+        "features": { "redmine-cli": {} }
+    }
+}

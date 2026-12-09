@@ -9,6 +9,7 @@ This repository contains my custom [Dev Container Features](https://containers.d
 | [github-cli](src/github-cli/README.md) | Install the GitHub CLI (`gh`) and persist its configuration in a mounted volume across container rebuilds |
 | [gitlab-cli](src/gitlab-cli/README.md) | Install the GitLab CLI (`glab`) and persist its configuration in a mounted volume across container rebuilds |
 | [goss](src/goss/README.md)             | Install Goss, a YAML-based tool for validating systems and containers |
+| [redmine-cli](src/redmine-cli/README.md) | Install Redmine CLI (`redmine`) and persist its default configuration in a mounted volume across container rebuilds |
 
 ## Development
 
